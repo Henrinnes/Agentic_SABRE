@@ -331,8 +331,11 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.model_selection import train_test_split
 
 # Optional: CTGAN (installed via sdv). If unavailable, set HAS_CTG=False to skip.
+# sdv.tabular.CTGAN was removed from the SDV package; current API is
+# sdv.single_table.CTGANSynthesizer + sdv.metadata.SingleTableMetadata.
 try:
-    from sdv.tabular import CTGAN as SDV_CTGAN
+    from sdv.single_table import CTGANSynthesizer as SDV_CTGAN
+    from sdv.metadata import SingleTableMetadata
     HAS_CTG = True
 except Exception:
     HAS_CTG = False
@@ -416,10 +419,12 @@ class DecisionTrainer:
         df = pd.DataFrame(X_tr, columns=cols)
         df["label"] = y_tr.astype(int)
 
-        model = SDV_CTGAN(epochs=self.cfg.ctgan_epochs)
+        metadata = SingleTableMetadata()
+        metadata.detect_from_dataframe(df)
+        model = SDV_CTGAN(metadata, epochs=self.cfg.ctgan_epochs, verbose=False)
         model.fit(df)
 
-        synth = model.sample(self.cfg.ctgan_samples)
+        synth = model.sample(num_rows=self.cfg.ctgan_samples)
         synth = synth.replace([np.inf, -np.inf], np.nan).dropna()
         X_syn = synth[cols].to_numpy(dtype=np.float32)
         y_syn = synth["label"].to_numpy(dtype=np.float32)
