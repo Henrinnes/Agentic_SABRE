@@ -1,22 +1,22 @@
 {
   "baseline": {
     "B": {
-      "detection_rate": 0.9370956146657081,
-      "escalation_rate": 0.0514018691588785,
-      "triage_coverage": 0.9884974838245866,
-      "miss_rate": 0.011502516175413372,
-      "mean_prob": 0.8660348200336407,
-      "mean_uncert": 0.0641975413212857,
-      "high_uncert_rate": 0.21926671459381739
+      "detection_rate": 0.9392523364485982,
+      "escalation_rate": 0.04744787922358016,
+      "triage_coverage": 0.9867002156721782,
+      "miss_rate": 0.013299784327821711,
+      "mean_prob": 0.8665196587711387,
+      "mean_uncert": 0.06398262271177949,
+      "high_uncert_rate": 0.22429906542056074
     },
     "BK": {
-      "detection_rate": 0.9475197699496765,
-      "escalation_rate": 0.04205607476635514,
-      "triage_coverage": 0.9895758447160317,
-      "miss_rate": 0.010424155283968369,
-      "mean_prob": 0.700945460136735,
-      "mean_uncert": 0.0641975413212857,
-      "high_uncert_rate": 0.21926671459381739
+      "detection_rate": 0.9496764917325665,
+      "escalation_rate": 0.037742631200575125,
+      "triage_coverage": 0.9874191229331416,
+      "miss_rate": 0.012580877066858375,
+      "mean_prob": 0.7014131683511522,
+      "mean_uncert": 0.06398262271177949,
+      "high_uncert_rate": 0.22429906542056074
     }
   },
   "attacks": {
@@ -24,211 +24,211 @@
       "0.0": {
         "alpha": 0.0,
         "B": {
-          "detection_rate": 0.9345794392523364,
-          "escalation_rate": 0.053199137311286844,
-          "triage_coverage": 0.9877785765636233,
-          "miss_rate": 0.012221423436376708,
-          "mean_prob": 0.8661617438134314,
-          "mean_uncert": 0.06222196888473667,
-          "high_uncert_rate": 0.22070452911574406
+          "detection_rate": 0.9360172537742631,
+          "escalation_rate": 0.053558590941768514,
+          "triage_coverage": 0.9895758447160317,
+          "miss_rate": 0.010424155283968369,
+          "mean_prob": 0.8663894761752774,
+          "mean_uncert": 0.06350504654273942,
+          "high_uncert_rate": 0.21998562185478074
         },
         "BK": {
-          "detection_rate": 0.9421279654924515,
-          "escalation_rate": 0.04672897196261682,
-          "triage_coverage": 0.9888569374550683,
-          "miss_rate": 0.011143062544931704,
-          "mean_prob": 0.6996192535100352,
-          "mean_uncert": 0.06222196888473667,
-          "high_uncert_rate": 0.22070452911574406
+          "detection_rate": 0.9457225017972681,
+          "escalation_rate": 0.04457225017972682,
+          "triage_coverage": 0.990294751976995,
+          "miss_rate": 0.009705248023005032,
+          "mean_prob": 0.7007628025970469,
+          "mean_uncert": 0.06350504654273942,
+          "high_uncert_rate": 0.21998562185478074
         }
       },
       "0.1": {
         "alpha": 0.1,
         "B": {
-          "detection_rate": 0.9547088425593099,
-          "escalation_rate": 0.037742631200575125,
-          "triage_coverage": 0.992451473759885,
-          "miss_rate": 0.007548526240115025,
-          "mean_prob": 0.8813159616907094,
-          "mean_uncert": 0.05809667035787501,
-          "high_uncert_rate": 0.19122933141624732
+          "detection_rate": 0.9525521207764198,
+          "escalation_rate": 0.038820992092020126,
+          "triage_coverage": 0.99137311286844,
+          "miss_rate": 0.008626887131560028,
+          "mean_prob": 0.881516548158838,
+          "mean_uncert": 0.05832807985636972,
+          "high_uncert_rate": 0.195902228612509
         },
         "BK": {
-          "detection_rate": 0.9590222861250899,
-          "escalation_rate": 0.03306973400431344,
+          "detection_rate": 0.9583033788641265,
+          "escalation_rate": 0.03378864126527678,
           "triage_coverage": 0.9920920201294033,
           "miss_rate": 0.007907979870596693,
-          "mean_prob": 0.7068063993708952,
-          "mean_uncert": 0.05809667035787501,
-          "high_uncert_rate": 0.19122933141624732
+          "mean_prob": 0.7088905010883925,
+          "mean_uncert": 0.05832807985636972,
+          "high_uncert_rate": 0.195902228612509
         }
       },
       "0.2": {
         "alpha": 0.2,
         "B": {
-          "detection_rate": 0.9615384615384616,
-          "escalation_rate": 0.03306973400431344,
-          "triage_coverage": 0.994608195542775,
-          "miss_rate": 0.005391804457225018,
-          "mean_prob": 0.8895089305698936,
-          "mean_uncert": 0.05518079201151061,
-          "high_uncert_rate": 0.17828900071890727
+          "detection_rate": 0.9622573687994249,
+          "escalation_rate": 0.030913012221423435,
+          "triage_coverage": 0.9931703810208483,
+          "miss_rate": 0.006829618979151689,
+          "mean_prob": 0.8898033117172446,
+          "mean_uncert": 0.0553870514835679,
+          "high_uncert_rate": 0.17613227893601727
         },
         "BK": {
-          "detection_rate": 0.9647735442127966,
-          "escalation_rate": 0.03055355859094177,
-          "triage_coverage": 0.9953271028037384,
-          "miss_rate": 0.004672897196261682,
-          "mean_prob": 0.7126651293223846,
-          "mean_uncert": 0.05518079201151061,
-          "high_uncert_rate": 0.17828900071890727
+          "detection_rate": 0.9676491732566499,
+          "escalation_rate": 0.025880661394680086,
+          "triage_coverage": 0.9935298346513299,
+          "miss_rate": 0.006470165348670022,
+          "mean_prob": 0.7127270503471773,
+          "mean_uncert": 0.0553870514835679,
+          "high_uncert_rate": 0.17613227893601727
         }
       },
       "0.3": {
         "alpha": 0.3,
         "B": {
-          "detection_rate": 0.9622573687994249,
-          "escalation_rate": 0.0312724658519051,
-          "triage_coverage": 0.9935298346513299,
-          "miss_rate": 0.006470165348670022,
-          "mean_prob": 0.8953544445734908,
-          "mean_uncert": 0.05228284008503029,
-          "high_uncert_rate": 0.16247304097771387
+          "detection_rate": 0.9629762760603882,
+          "escalation_rate": 0.029115744069015098,
+          "triage_coverage": 0.9920920201294033,
+          "miss_rate": 0.007907979870596693,
+          "mean_prob": 0.8956569828016725,
+          "mean_uncert": 0.05182655217036057,
+          "high_uncert_rate": 0.16355140186915887
         },
         "BK": {
-          "detection_rate": 0.9680086268871315,
-          "escalation_rate": 0.026599568655643422,
-          "triage_coverage": 0.994608195542775,
-          "miss_rate": 0.005391804457225018,
-          "mean_prob": 0.715701692582307,
-          "mean_uncert": 0.05228284008503029,
-          "high_uncert_rate": 0.16247304097771387
+          "detection_rate": 0.9708842559309849,
+          "escalation_rate": 0.02192667145938174,
+          "triage_coverage": 0.9928109273903667,
+          "miss_rate": 0.007189072609633357,
+          "mean_prob": 0.714943855971106,
+          "mean_uncert": 0.05182655217036057,
+          "high_uncert_rate": 0.16355140186915887
         }
       },
       "0.4": {
         "alpha": 0.4,
         "B": {
-          "detection_rate": 0.9669302659956865,
-          "escalation_rate": 0.026599568655643422,
-          "triage_coverage": 0.9935298346513299,
-          "miss_rate": 0.006470165348670022,
-          "mean_prob": 0.899134483038415,
-          "mean_uncert": 0.05127657038706762,
-          "high_uncert_rate": 0.1531272465851905
+          "detection_rate": 0.9680086268871315,
+          "escalation_rate": 0.025880661394680086,
+          "triage_coverage": 0.9938892882818117,
+          "miss_rate": 0.006110711718188354,
+          "mean_prob": 0.8989899344019201,
+          "mean_uncert": 0.05138333745603479,
+          "high_uncert_rate": 0.15815959741193386
         },
         "BK": {
-          "detection_rate": 0.9716031631919483,
-          "escalation_rate": 0.023005032350826744,
+          "detection_rate": 0.9734004313443566,
+          "escalation_rate": 0.021207764198418404,
           "triage_coverage": 0.994608195542775,
           "miss_rate": 0.005391804457225018,
-          "mean_prob": 0.7164201381663832,
-          "mean_uncert": 0.05127657038706762,
-          "high_uncert_rate": 0.1531272465851905
+          "mean_prob": 0.7176623334833652,
+          "mean_uncert": 0.05138333745603479,
+          "high_uncert_rate": 0.15815959741193386
         }
       },
       "0.5": {
         "alpha": 0.5,
         "B": {
-          "detection_rate": 0.9705248023005032,
-          "escalation_rate": 0.025880661394680086,
-          "triage_coverage": 0.9964054636951833,
-          "miss_rate": 0.0035945363048166786,
-          "mean_prob": 0.9015586689599313,
-          "mean_uncert": 0.05046191199070863,
-          "high_uncert_rate": 0.15636232925952553
+          "detection_rate": 0.9676491732566499,
+          "escalation_rate": 0.026599568655643422,
+          "triage_coverage": 0.9942487419122933,
+          "miss_rate": 0.005751258087706686,
+          "mean_prob": 0.9015567981986842,
+          "mean_uncert": 0.049900401892514504,
+          "high_uncert_rate": 0.15600287562904386
         },
         "BK": {
-          "detection_rate": 0.97411933860532,
-          "escalation_rate": 0.02228612508986341,
-          "triage_coverage": 0.9964054636951833,
-          "miss_rate": 0.0035945363048166786,
-          "mean_prob": 0.7192067457255884,
-          "mean_uncert": 0.05046191199070863,
-          "high_uncert_rate": 0.15636232925952553
+          "detection_rate": 0.9748382458662832,
+          "escalation_rate": 0.019769949676491733,
+          "triage_coverage": 0.994608195542775,
+          "miss_rate": 0.005391804457225018,
+          "mean_prob": 0.7187115069154696,
+          "mean_uncert": 0.049900401892514504,
+          "high_uncert_rate": 0.15600287562904386
         }
       },
       "0.6": {
         "alpha": 0.6,
         "B": {
-          "detection_rate": 0.9669302659956865,
-          "escalation_rate": 0.028037383177570093,
-          "triage_coverage": 0.9949676491732566,
-          "miss_rate": 0.0050323508267433505,
-          "mean_prob": 0.9016851994652892,
-          "mean_uncert": 0.05010541731042904,
-          "high_uncert_rate": 0.15276779295470885
+          "detection_rate": 0.9672897196261683,
+          "escalation_rate": 0.029475197699496764,
+          "triage_coverage": 0.996764917325665,
+          "miss_rate": 0.003235082674335011,
+          "mean_prob": 0.9010374300385404,
+          "mean_uncert": 0.0506397527354997,
+          "high_uncert_rate": 0.15348670021567218
         },
         "BK": {
-          "detection_rate": 0.9712437095614666,
-          "escalation_rate": 0.02372393961179008,
-          "triage_coverage": 0.9949676491732566,
-          "miss_rate": 0.0050323508267433505,
-          "mean_prob": 0.7185117711221343,
-          "mean_uncert": 0.05010541731042904,
-          "high_uncert_rate": 0.15276779295470885
+          "detection_rate": 0.9719626168224299,
+          "escalation_rate": 0.024442846872753415,
+          "triage_coverage": 0.9964054636951833,
+          "miss_rate": 0.0035945363048166786,
+          "mean_prob": 0.7190960980161736,
+          "mean_uncert": 0.0506397527354997,
+          "high_uncert_rate": 0.15348670021567218
         }
       },
       "0.7": {
         "alpha": 0.7,
         "B": {
-          "detection_rate": 0.9680086268871315,
-          "escalation_rate": 0.025880661394680086,
-          "triage_coverage": 0.9938892882818117,
-          "miss_rate": 0.006110711718188354,
-          "mean_prob": 0.9006993275438385,
-          "mean_uncert": 0.05068526749549692,
-          "high_uncert_rate": 0.15276779295470885
+          "detection_rate": 0.9658519051042416,
+          "escalation_rate": 0.02875629043853343,
+          "triage_coverage": 0.994608195542775,
+          "miss_rate": 0.005391804457225018,
+          "mean_prob": 0.9005878418657224,
+          "mean_uncert": 0.05038022198496932,
+          "high_uncert_rate": 0.15636232925952553
         },
         "BK": {
-          "detection_rate": 0.9708842559309849,
-          "escalation_rate": 0.022645578720345075,
-          "triage_coverage": 0.9935298346513299,
-          "miss_rate": 0.006470165348670022,
-          "mean_prob": 0.717662723408242,
-          "mean_uncert": 0.05068526749549692,
-          "high_uncert_rate": 0.15276779295470885
+          "detection_rate": 0.9723220704529115,
+          "escalation_rate": 0.02228612508986341,
+          "triage_coverage": 0.994608195542775,
+          "miss_rate": 0.005391804457225018,
+          "mean_prob": 0.7170107644399472,
+          "mean_uncert": 0.05038022198496932,
+          "high_uncert_rate": 0.15636232925952553
         }
       },
       "0.8": {
         "alpha": 0.8,
         "B": {
-          "detection_rate": 0.9687275341480949,
-          "escalation_rate": 0.02336448598130841,
-          "triage_coverage": 0.9920920201294033,
-          "miss_rate": 0.007907979870596693,
-          "mean_prob": 0.8980722781257352,
-          "mean_uncert": 0.05189536480222779,
-          "high_uncert_rate": 0.16175413371675054
-        },
-        "BK": {
-          "detection_rate": 0.9734004313443566,
-          "escalation_rate": 0.020129403306973402,
+          "detection_rate": 0.9672897196261683,
+          "escalation_rate": 0.026240115025161753,
           "triage_coverage": 0.9935298346513299,
           "miss_rate": 0.006470165348670022,
-          "mean_prob": 0.715767238739045,
-          "mean_uncert": 0.05189536480222779,
-          "high_uncert_rate": 0.16175413371675054
+          "mean_prob": 0.8973585056953833,
+          "mean_uncert": 0.05266926759289539,
+          "high_uncert_rate": 0.16930265995686555
+        },
+        "BK": {
+          "detection_rate": 0.9683680805176133,
+          "escalation_rate": 0.025521207764198417,
+          "triage_coverage": 0.9938892882818117,
+          "miss_rate": 0.006110711718188354,
+          "mean_prob": 0.7160950691026109,
+          "mean_uncert": 0.05266926759289539,
+          "high_uncert_rate": 0.16930265995686555
         }
       },
       "1.0": {
         "alpha": 1.0,
         "B": {
-          "detection_rate": 0.9554277498202732,
-          "escalation_rate": 0.03450754852624011,
-          "triage_coverage": 0.9899352983465133,
-          "miss_rate": 0.010064701653486701,
-          "mean_prob": 0.8750007910577622,
-          "mean_uncert": 0.06401206657881657,
-          "high_uncert_rate": 0.22070452911574406
+          "detection_rate": 0.9529115744069016,
+          "escalation_rate": 0.037742631200575125,
+          "triage_coverage": 0.9906542056074766,
+          "miss_rate": 0.009345794392523364,
+          "mean_prob": 0.8731338874705399,
+          "mean_uncert": 0.06496934403619978,
+          "high_uncert_rate": 0.22429906542056074
         },
         "BK": {
-          "detection_rate": 0.9615384615384616,
-          "escalation_rate": 0.029834651329978434,
-          "triage_coverage": 0.99137311286844,
-          "miss_rate": 0.008626887131560028,
-          "mean_prob": 0.7045609797401278,
-          "mean_uncert": 0.06401206657881657,
-          "high_uncert_rate": 0.22070452911574406
+          "detection_rate": 0.9601006470165349,
+          "escalation_rate": 0.03199137311286844,
+          "triage_coverage": 0.9920920201294033,
+          "miss_rate": 0.007907979870596693,
+          "mean_prob": 0.7042624903193359,
+          "mean_uncert": 0.06496934403619978,
+          "high_uncert_rate": 0.22429906542056074
         }
       }
     },
@@ -236,211 +236,211 @@
       "0.0": {
         "alpha": 0.0,
         "B": {
-          "detection_rate": 0.9374550682961897,
-          "escalation_rate": 0.0514018691588785,
-          "triage_coverage": 0.9888569374550683,
-          "miss_rate": 0.011143062544931704,
-          "mean_prob": 0.8658954176586372,
-          "mean_uncert": 0.0633003117769884,
-          "high_uncert_rate": 0.21603163191948238
+          "detection_rate": 0.9335010783608915,
+          "escalation_rate": 0.056434219985621856,
+          "triage_coverage": 0.9899352983465133,
+          "miss_rate": 0.010064701653486701,
+          "mean_prob": 0.8659299447888386,
+          "mean_uncert": 0.06340559937962653,
+          "high_uncert_rate": 0.22142343637670742
         },
         "BK": {
-          "detection_rate": 0.9442846872753414,
-          "escalation_rate": 0.04457225017972682,
-          "triage_coverage": 0.9888569374550683,
-          "miss_rate": 0.011143062544931704,
-          "mean_prob": 0.7000387832963239,
-          "mean_uncert": 0.0633003117769884,
-          "high_uncert_rate": 0.21603163191948238
+          "detection_rate": 0.9428468727534148,
+          "escalation_rate": 0.04780733285406183,
+          "triage_coverage": 0.9906542056074766,
+          "miss_rate": 0.009345794392523364,
+          "mean_prob": 0.700240408950133,
+          "mean_uncert": 0.06340559937962653,
+          "high_uncert_rate": 0.22142343637670742
         }
       },
       "0.1": {
         "alpha": 0.1,
         "B": {
-          "detection_rate": 0.9496764917325665,
-          "escalation_rate": 0.04205607476635514,
-          "triage_coverage": 0.9917325664989216,
-          "miss_rate": 0.00826743350107836,
-          "mean_prob": 0.8768377201628318,
-          "mean_uncert": 0.05987100802968255,
-          "high_uncert_rate": 0.202372393961179
+          "detection_rate": 0.9507548526240115,
+          "escalation_rate": 0.04241552839683681,
+          "triage_coverage": 0.9931703810208483,
+          "miss_rate": 0.006829618979151689,
+          "mean_prob": 0.8766480612546462,
+          "mean_uncert": 0.06081770062456846,
+          "high_uncert_rate": 0.2048885693745507
         },
         "BK": {
-          "detection_rate": 0.9586628324946082,
-          "escalation_rate": 0.03414809489575845,
-          "triage_coverage": 0.9928109273903667,
-          "miss_rate": 0.007189072609633357,
-          "mean_prob": 0.706266083667727,
-          "mean_uncert": 0.05987100802968255,
-          "high_uncert_rate": 0.202372393961179
+          "detection_rate": 0.9583033788641265,
+          "escalation_rate": 0.03486700215672178,
+          "triage_coverage": 0.9931703810208483,
+          "miss_rate": 0.006829618979151689,
+          "mean_prob": 0.7061241478937069,
+          "mean_uncert": 0.06081770062456846,
+          "high_uncert_rate": 0.2048885693745507
         }
       },
       "0.2": {
         "alpha": 0.2,
         "B": {
-          "detection_rate": 0.9604601006470166,
-          "escalation_rate": 0.03450754852624011,
-          "triage_coverage": 0.9949676491732566,
-          "miss_rate": 0.0050323508267433505,
-          "mean_prob": 0.884287057797298,
-          "mean_uncert": 0.057455121402862415,
-          "high_uncert_rate": 0.18799424874191228
+          "detection_rate": 0.9579439252336449,
+          "escalation_rate": 0.036304816678648454,
+          "triage_coverage": 0.9942487419122933,
+          "miss_rate": 0.005751258087706686,
+          "mean_prob": 0.8842138936723054,
+          "mean_uncert": 0.057748964381588594,
+          "high_uncert_rate": 0.19122933141624732
         },
         "BK": {
-          "detection_rate": 0.9651329978432782,
-          "escalation_rate": 0.03055355859094177,
-          "triage_coverage": 0.99568655643422,
-          "miss_rate": 0.004313443565780014,
-          "mean_prob": 0.7087383580181177,
-          "mean_uncert": 0.057455121402862415,
-          "high_uncert_rate": 0.18799424874191228
+          "detection_rate": 0.9626168224299065,
+          "escalation_rate": 0.03199137311286844,
+          "triage_coverage": 0.994608195542775,
+          "miss_rate": 0.005391804457225018,
+          "mean_prob": 0.7099577036848939,
+          "mean_uncert": 0.057748964381588594,
+          "high_uncert_rate": 0.19122933141624732
         }
       },
       "0.3": {
         "alpha": 0.3,
         "B": {
           "detection_rate": 0.9615384615384616,
-          "escalation_rate": 0.03235082674335011,
-          "triage_coverage": 0.9938892882818117,
-          "miss_rate": 0.006110711718188354,
-          "mean_prob": 0.8890580000606245,
-          "mean_uncert": 0.055231523839300724,
-          "high_uncert_rate": 0.16750539180445723
+          "escalation_rate": 0.036304816678648454,
+          "triage_coverage": 0.9978432782171099,
+          "miss_rate": 0.002156721782890007,
+          "mean_prob": 0.8887212802753077,
+          "mean_uncert": 0.05552066646358935,
+          "high_uncert_rate": 0.17505391804457224
         },
         "BK": {
-          "detection_rate": 0.9672897196261683,
-          "escalation_rate": 0.027677929547088427,
-          "triage_coverage": 0.9949676491732566,
-          "miss_rate": 0.0050323508267433505,
-          "mean_prob": 0.7105654350600435,
-          "mean_uncert": 0.055231523839300724,
-          "high_uncert_rate": 0.16750539180445723
+          "detection_rate": 0.9651329978432782,
+          "escalation_rate": 0.03163191948238677,
+          "triage_coverage": 0.996764917325665,
+          "miss_rate": 0.003235082674335011,
+          "mean_prob": 0.7120904444377417,
+          "mean_uncert": 0.05552066646358935,
+          "high_uncert_rate": 0.17505391804457224
         }
       },
       "0.4": {
         "alpha": 0.4,
         "B": {
           "detection_rate": 0.9672897196261683,
-          "escalation_rate": 0.029115744069015098,
-          "triage_coverage": 0.9964054636951833,
-          "miss_rate": 0.0035945363048166786,
-          "mean_prob": 0.8922319574935039,
-          "mean_uncert": 0.05482926870838774,
-          "high_uncert_rate": 0.16391085549964055
+          "escalation_rate": 0.027677929547088427,
+          "triage_coverage": 0.9949676491732566,
+          "miss_rate": 0.0050323508267433505,
+          "mean_prob": 0.8920470974632384,
+          "mean_uncert": 0.05546151925490711,
+          "high_uncert_rate": 0.1689432063263839
         },
         "BK": {
-          "detection_rate": 0.9701653486700216,
-          "escalation_rate": 0.026599568655643422,
-          "triage_coverage": 0.996764917325665,
-          "miss_rate": 0.003235082674335011,
-          "mean_prob": 0.7139303266649261,
-          "mean_uncert": 0.05482926870838774,
-          "high_uncert_rate": 0.16391085549964055
+          "detection_rate": 0.9719626168224299,
+          "escalation_rate": 0.02336448598130841,
+          "triage_coverage": 0.9953271028037384,
+          "miss_rate": 0.004672897196261682,
+          "mean_prob": 0.7133592908544497,
+          "mean_uncert": 0.05546151925490711,
+          "high_uncert_rate": 0.1689432063263839
         }
       },
       "0.5": {
         "alpha": 0.5,
         "B": {
-          "detection_rate": 0.9701653486700216,
-          "escalation_rate": 0.027677929547088427,
-          "triage_coverage": 0.9978432782171099,
-          "miss_rate": 0.002156721782890007,
-          "mean_prob": 0.8941002078729298,
-          "mean_uncert": 0.05553326594952453,
+          "detection_rate": 0.9680086268871315,
+          "escalation_rate": 0.02875629043853343,
+          "triage_coverage": 0.996764917325665,
+          "miss_rate": 0.003235082674335011,
+          "mean_prob": 0.8937547858616994,
+          "mean_uncert": 0.05569690263702579,
           "high_uncert_rate": 0.16391085549964055
         },
         "BK": {
-          "detection_rate": 0.9716031631919483,
-          "escalation_rate": 0.025521207764198417,
-          "triage_coverage": 0.9971243709561467,
-          "miss_rate": 0.002875629043853343,
-          "mean_prob": 0.7140669478136995,
-          "mean_uncert": 0.05553326594952453,
+          "detection_rate": 0.9723220704529115,
+          "escalation_rate": 0.024442846872753415,
+          "triage_coverage": 0.996764917325665,
+          "miss_rate": 0.003235082674335011,
+          "mean_prob": 0.7150663196616073,
+          "mean_uncert": 0.05569690263702579,
           "high_uncert_rate": 0.16391085549964055
         }
       },
       "0.6": {
         "alpha": 0.6,
         "B": {
-          "detection_rate": 0.9719626168224299,
-          "escalation_rate": 0.026599568655643422,
+          "detection_rate": 0.9708842559309849,
+          "escalation_rate": 0.027677929547088427,
           "triage_coverage": 0.9985621854780733,
           "miss_rate": 0.0014378145219266715,
-          "mean_prob": 0.8942206659154078,
-          "mean_uncert": 0.05627995127890531,
-          "high_uncert_rate": 0.1689432063263839
+          "mean_prob": 0.8938455290390723,
+          "mean_uncert": 0.0572627134138388,
+          "high_uncert_rate": 0.1710999281092739
         },
         "BK": {
-          "detection_rate": 0.9759166067577283,
-          "escalation_rate": 0.022645578720345075,
-          "triage_coverage": 0.9985621854780733,
-          "miss_rate": 0.0014378145219266715,
-          "mean_prob": 0.7141407434477074,
-          "mean_uncert": 0.05627995127890531,
-          "high_uncert_rate": 0.1689432063263839
+          "detection_rate": 0.9751976994967649,
+          "escalation_rate": 0.02372393961179008,
+          "triage_coverage": 0.998921639108555,
+          "miss_rate": 0.0010783608914450035,
+          "mean_prob": 0.7146502729213383,
+          "mean_uncert": 0.0572627134138388,
+          "high_uncert_rate": 0.1710999281092739
         }
       },
       "0.7": {
         "alpha": 0.7,
         "B": {
-          "detection_rate": 0.9701653486700216,
-          "escalation_rate": 0.027677929547088427,
-          "triage_coverage": 0.9978432782171099,
-          "miss_rate": 0.002156721782890007,
-          "mean_prob": 0.8912319064523294,
-          "mean_uncert": 0.058682190881360216,
-          "high_uncert_rate": 0.17181883537023723
+          "detection_rate": 0.9730409777138749,
+          "escalation_rate": 0.02516175413371675,
+          "triage_coverage": 0.9982027318475917,
+          "miss_rate": 0.0017972681524083393,
+          "mean_prob": 0.8908166482476859,
+          "mean_uncert": 0.05800061524084232,
+          "high_uncert_rate": 0.17505391804457224
         },
         "BK": {
-          "detection_rate": 0.9755571531272466,
-          "escalation_rate": 0.023005032350826744,
-          "triage_coverage": 0.9985621854780733,
-          "miss_rate": 0.0014378145219266715,
-          "mean_prob": 0.7129537730647143,
-          "mean_uncert": 0.058682190881360216,
-          "high_uncert_rate": 0.17181883537023723
+          "detection_rate": 0.9784327821711,
+          "escalation_rate": 0.020488856937455068,
+          "triage_coverage": 0.998921639108555,
+          "miss_rate": 0.0010783608914450035,
+          "mean_prob": 0.7127317570573044,
+          "mean_uncert": 0.05800061524084232,
+          "high_uncert_rate": 0.17505391804457224
         }
       },
       "0.8": {
         "alpha": 0.8,
         "B": {
-          "detection_rate": 0.9730409777138749,
-          "escalation_rate": 0.025521207764198417,
-          "triage_coverage": 0.9985621854780733,
-          "miss_rate": 0.0014378145219266715,
-          "mean_prob": 0.8845872238123057,
-          "mean_uncert": 0.06177336610210082,
-          "high_uncert_rate": 0.1790079079798706
+          "detection_rate": 0.9708842559309849,
+          "escalation_rate": 0.028037383177570093,
+          "triage_coverage": 0.998921639108555,
+          "miss_rate": 0.0010783608914450035,
+          "mean_prob": 0.8844957689317459,
+          "mean_uncert": 0.06297497482288102,
+          "high_uncert_rate": 0.1822429906542056
         },
         "BK": {
           "detection_rate": 0.9766355140186916,
-          "escalation_rate": 0.022645578720345075,
-          "triage_coverage": 0.9992810927390366,
-          "miss_rate": 0.0007189072609633358,
-          "mean_prob": 0.7095306327755313,
-          "mean_uncert": 0.06177336610210082,
-          "high_uncert_rate": 0.1790079079798706
+          "escalation_rate": 0.02228612508986341,
+          "triage_coverage": 0.998921639108555,
+          "miss_rate": 0.0010783608914450035,
+          "mean_prob": 0.7101380610992526,
+          "mean_uncert": 0.06297497482288102,
+          "high_uncert_rate": 0.1822429906542056
         }
       },
       "1.0": {
         "alpha": 1.0,
         "B": {
-          "detection_rate": 0.9640546369518332,
-          "escalation_rate": 0.03378864126527678,
-          "triage_coverage": 0.9978432782171099,
-          "miss_rate": 0.002156721782890007,
-          "mean_prob": 0.8682361180973751,
-          "mean_uncert": 0.06808402667839433,
-          "high_uncert_rate": 0.2113587347232207
+          "detection_rate": 0.9615384615384616,
+          "escalation_rate": 0.03702372393961179,
+          "triage_coverage": 0.9985621854780733,
+          "miss_rate": 0.0014378145219266715,
+          "mean_prob": 0.8680391691057353,
+          "mean_uncert": 0.06850948026525974,
+          "high_uncert_rate": 0.21099928109273905
         },
         "BK": {
-          "detection_rate": 0.9687275341480949,
+          "detection_rate": 0.9694464414090582,
           "escalation_rate": 0.029115744069015098,
-          "triage_coverage": 0.9978432782171099,
-          "miss_rate": 0.002156721782890007,
-          "mean_prob": 0.7027072251039891,
-          "mean_uncert": 0.06808402667839433,
-          "high_uncert_rate": 0.2113587347232207
+          "triage_coverage": 0.9985621854780733,
+          "miss_rate": 0.0014378145219266715,
+          "mean_prob": 0.7023143736320185,
+          "mean_uncert": 0.06850948026525974,
+          "high_uncert_rate": 0.21099928109273905
         }
       }
     },
@@ -448,148 +448,148 @@
       "0.0": {
         "alpha": 0.0,
         "B": {
-          "detection_rate": 0.9367361610352265,
-          "escalation_rate": 0.05212077641984184,
+          "detection_rate": 0.9399712437095614,
+          "escalation_rate": 0.04888569374550683,
           "triage_coverage": 0.9888569374550683,
           "miss_rate": 0.011143062544931704,
-          "mean_prob": 0.866371117966028,
-          "mean_uncert": 0.06341015552487086,
-          "high_uncert_rate": 0.22106398274622574
+          "mean_prob": 0.8662985422834117,
+          "mean_uncert": 0.06372753858419321,
+          "high_uncert_rate": 0.22358015815959742
         },
         "BK": {
-          "detection_rate": 0.9435657800143782,
-          "escalation_rate": 0.04601006470165349,
+          "detection_rate": 0.9468008626887131,
+          "escalation_rate": 0.04277498202731848,
           "triage_coverage": 0.9895758447160317,
           "miss_rate": 0.010424155283968369,
-          "mean_prob": 0.7001896667970685,
-          "mean_uncert": 0.06341015552487086,
-          "high_uncert_rate": 0.22106398274622574
+          "mean_prob": 0.7005590612909791,
+          "mean_uncert": 0.06372753858419321,
+          "high_uncert_rate": 0.22358015815959742
         }
       },
       "0.1": {
         "alpha": 0.1,
         "B": {
-          "detection_rate": 0.9633357296908699,
-          "escalation_rate": 0.029475197699496764,
-          "triage_coverage": 0.9928109273903667,
-          "miss_rate": 0.007189072609633357,
-          "mean_prob": 0.8990296382566821,
-          "mean_uncert": 0.04583439324924675,
-          "high_uncert_rate": 0.13587347232207045
+          "detection_rate": 0.9636951833213515,
+          "escalation_rate": 0.029834651329978434,
+          "triage_coverage": 0.9935298346513299,
+          "miss_rate": 0.006470165348670022,
+          "mean_prob": 0.8991095369660291,
+          "mean_uncert": 0.04551449576478567,
+          "high_uncert_rate": 0.13515456506110712
         },
         "BK": {
           "detection_rate": 0.9701653486700216,
-          "escalation_rate": 0.02372393961179008,
-          "triage_coverage": 0.9938892882818117,
-          "miss_rate": 0.006110711718188354,
-          "mean_prob": 0.7174577138096758,
-          "mean_uncert": 0.04583439324924675,
-          "high_uncert_rate": 0.13587347232207045
+          "escalation_rate": 0.02336448598130841,
+          "triage_coverage": 0.9935298346513299,
+          "miss_rate": 0.006470165348670022,
+          "mean_prob": 0.7169454391516135,
+          "mean_uncert": 0.04551449576478567,
+          "high_uncert_rate": 0.13515456506110712
         }
       },
       "0.2": {
         "alpha": 0.2,
         "B": {
-          "detection_rate": 0.9766355140186916,
-          "escalation_rate": 0.017972681524083392,
-          "triage_coverage": 0.994608195542775,
-          "miss_rate": 0.005391804457225018,
-          "mean_prob": 0.915040852728291,
-          "mean_uncert": 0.03617756812775897,
-          "high_uncert_rate": 0.08554996405463695
+          "detection_rate": 0.9762760603882099,
+          "escalation_rate": 0.020129403306973402,
+          "triage_coverage": 0.9964054636951833,
+          "miss_rate": 0.0035945363048166786,
+          "mean_prob": 0.9153803980726505,
+          "mean_uncert": 0.03562178159784078,
+          "high_uncert_rate": 0.07907979870596693
         },
         "BK": {
-          "detection_rate": 0.9809489575844716,
-          "escalation_rate": 0.01509705248023005,
-          "triage_coverage": 0.9960460100647016,
-          "miss_rate": 0.003953989935298346,
-          "mean_prob": 0.7256755802825918,
-          "mean_uncert": 0.03617756812775897,
-          "high_uncert_rate": 0.08554996405463695
+          "detection_rate": 0.9805895039539899,
+          "escalation_rate": 0.01653486700215672,
+          "triage_coverage": 0.9971243709561467,
+          "miss_rate": 0.002875629043853343,
+          "mean_prob": 0.7253112461348282,
+          "mean_uncert": 0.03562178159784078,
+          "high_uncert_rate": 0.07907979870596693
         }
       },
       "0.3": {
         "alpha": 0.3,
         "B": {
-          "detection_rate": 0.9856218547807333,
-          "escalation_rate": 0.009705248023005032,
-          "triage_coverage": 0.9953271028037384,
-          "miss_rate": 0.004672897196261682,
-          "mean_prob": 0.9249440893145193,
-          "mean_uncert": 0.03014087606372203,
-          "high_uncert_rate": 0.054636951833213515
+          "detection_rate": 0.985981308411215,
+          "escalation_rate": 0.010783608914450037,
+          "triage_coverage": 0.996764917325665,
+          "miss_rate": 0.003235082674335011,
+          "mean_prob": 0.9245508439854955,
+          "mean_uncert": 0.030658407957192855,
+          "high_uncert_rate": 0.055355859094176854
         },
         "BK": {
-          "detection_rate": 0.9884974838245866,
-          "escalation_rate": 0.007189072609633357,
+          "detection_rate": 0.98705966930266,
+          "escalation_rate": 0.008626887131560028,
           "triage_coverage": 0.99568655643422,
           "miss_rate": 0.004313443565780014,
-          "mean_prob": 0.7302383956674147,
-          "mean_uncert": 0.03014087606372203,
-          "high_uncert_rate": 0.054636951833213515
+          "mean_prob": 0.7298944121257467,
+          "mean_uncert": 0.030658407957192855,
+          "high_uncert_rate": 0.055355859094176854
         }
       },
       "0.4": {
         "alpha": 0.4,
         "B": {
-          "detection_rate": 0.992451473759885,
-          "escalation_rate": 0.004313443565780014,
-          "triage_coverage": 0.996764917325665,
-          "miss_rate": 0.003235082674335011,
-          "mean_prob": 0.9309122922135976,
-          "mean_uncert": 0.02580334568091184,
-          "high_uncert_rate": 0.03666427030913012
+          "detection_rate": 0.9928109273903667,
+          "escalation_rate": 0.0050323508267433505,
+          "triage_coverage": 0.9978432782171099,
+          "miss_rate": 0.002156721782890007,
+          "mean_prob": 0.9300839335079848,
+          "mean_uncert": 0.02605851057259564,
+          "high_uncert_rate": 0.03522645578720345
         },
         "BK": {
-          "detection_rate": 0.9928109273903667,
-          "escalation_rate": 0.003953989935298346,
-          "triage_coverage": 0.996764917325665,
-          "miss_rate": 0.003235082674335011,
-          "mean_prob": 0.7328390700141361,
-          "mean_uncert": 0.02580334568091184,
-          "high_uncert_rate": 0.03666427030913012
+          "detection_rate": 0.9935298346513299,
+          "escalation_rate": 0.004672897196261682,
+          "triage_coverage": 0.9982027318475917,
+          "miss_rate": 0.0017972681524083393,
+          "mean_prob": 0.7319812992256935,
+          "mean_uncert": 0.02605851057259564,
+          "high_uncert_rate": 0.03522645578720345
         }
       },
       "0.5": {
         "alpha": 0.5,
         "B": {
-          "detection_rate": 0.9960460100647016,
-          "escalation_rate": 0.002156721782890007,
-          "triage_coverage": 0.9982027318475917,
-          "miss_rate": 0.0017972681524083393,
-          "mean_prob": 0.933693936023671,
-          "mean_uncert": 0.02271862453305176,
-          "high_uncert_rate": 0.020848310567936738
-        },
-        "BK": {
           "detection_rate": 0.99568655643422,
           "escalation_rate": 0.0017972681524083393,
           "triage_coverage": 0.9974838245866283,
           "miss_rate": 0.0025161754133716753,
-          "mean_prob": 0.7336516030330953,
-          "mean_uncert": 0.02271862453305176,
-          "high_uncert_rate": 0.020848310567936738
+          "mean_prob": 0.9340990661589214,
+          "mean_uncert": 0.022222928425442576,
+          "high_uncert_rate": 0.020488856937455068
+        },
+        "BK": {
+          "detection_rate": 0.9971243709561467,
+          "escalation_rate": 0.0014378145219266715,
+          "triage_coverage": 0.9985621854780733,
+          "miss_rate": 0.0014378145219266715,
+          "mean_prob": 0.7348737404939513,
+          "mean_uncert": 0.022222928425442576,
+          "high_uncert_rate": 0.020488856937455068
         }
       },
       "0.6": {
         "alpha": 0.6,
         "B": {
-          "detection_rate": 0.998921639108555,
+          "detection_rate": 0.9992810927390366,
           "escalation_rate": 0.0,
-          "triage_coverage": 0.998921639108555,
-          "miss_rate": 0.0010783608914450035,
-          "mean_prob": 0.9343693712840057,
-          "mean_uncert": 0.020106138110958075,
-          "high_uncert_rate": 0.009345794392523364
+          "triage_coverage": 0.9992810927390366,
+          "miss_rate": 0.0007189072609633358,
+          "mean_prob": 0.9338696863285335,
+          "mean_uncert": 0.020755231510998347,
+          "high_uncert_rate": 0.01509705248023005
         },
         "BK": {
-          "detection_rate": 0.9982027318475917,
-          "escalation_rate": 0.0007189072609633358,
+          "detection_rate": 0.9985621854780733,
+          "escalation_rate": 0.0003594536304816679,
           "triage_coverage": 0.998921639108555,
           "miss_rate": 0.0010783608914450035,
-          "mean_prob": 0.7343876352366314,
-          "mean_uncert": 0.020106138110958075,
-          "high_uncert_rate": 0.009345794392523364
+          "mean_prob": 0.7344374040116259,
+          "mean_uncert": 0.020755231510998347,
+          "high_uncert_rate": 0.01509705248023005
         }
       },
       "0.7": {
@@ -599,18 +599,18 @@
           "escalation_rate": 0.0,
           "triage_coverage": 1.0,
           "miss_rate": 0.0,
-          "mean_prob": 0.933117784372257,
-          "mean_uncert": 0.018787173225727177,
-          "high_uncert_rate": 0.005751258087706686
+          "mean_prob": 0.9332230546806974,
+          "mean_uncert": 0.01893780207393927,
+          "high_uncert_rate": 0.006110711718188354
         },
         "BK": {
           "detection_rate": 1.0,
           "escalation_rate": 0.0,
           "triage_coverage": 1.0,
           "miss_rate": 0.0,
-          "mean_prob": 0.7338209900118566,
-          "mean_uncert": 0.018787173225727177,
-          "high_uncert_rate": 0.005751258087706686
+          "mean_prob": 0.7338274478066061,
+          "mean_uncert": 0.01893780207393927,
+          "high_uncert_rate": 0.006110711718188354
         }
       },
       "0.8": {
@@ -620,18 +620,18 @@
           "escalation_rate": 0.0,
           "triage_coverage": 1.0,
           "miss_rate": 0.0,
-          "mean_prob": 0.9315878801385248,
-          "mean_uncert": 0.018209897536969537,
-          "high_uncert_rate": 0.0017972681524083393
+          "mean_prob": 0.9319437971696162,
+          "mean_uncert": 0.018092327278569718,
+          "high_uncert_rate": 0.0007189072609633358
         },
         "BK": {
           "detection_rate": 1.0,
           "escalation_rate": 0.0,
           "triage_coverage": 1.0,
           "miss_rate": 0.0,
-          "mean_prob": 0.7335828776939322,
-          "mean_uncert": 0.018209897536969537,
-          "high_uncert_rate": 0.0017972681524083393
+          "mean_prob": 0.7335023360285375,
+          "mean_uncert": 0.018092327278569718,
+          "high_uncert_rate": 0.0007189072609633358
         }
       },
       "1.0": {
@@ -641,8 +641,8 @@
           "escalation_rate": 0.0,
           "triage_coverage": 1.0,
           "miss_rate": 0.0,
-          "mean_prob": 0.9172017547314669,
-          "mean_uncert": 0.022802925655433518,
+          "mean_prob": 0.9173023570449467,
+          "mean_uncert": 0.022820955453042843,
           "high_uncert_rate": 0.0
         },
         "BK": {
@@ -650,8 +650,8 @@
           "escalation_rate": 0.0,
           "triage_coverage": 1.0,
           "miss_rate": 0.0,
-          "mean_prob": 0.7257347992808162,
-          "mean_uncert": 0.022802925655433518,
+          "mean_prob": 0.7256157095701381,
+          "mean_uncert": 0.022820955453042843,
           "high_uncert_rate": 0.0
         }
       }
@@ -665,18 +665,18 @@
         "escalation_rate": 0.03361344537815126,
         "triage_coverage": 0.9915966386554622,
         "miss_rate": 0.008403361344537815,
-        "mean_prob": 0.899603337206009,
-        "mean_uncert": 0.051944807592482004,
-        "high_uncert_rate": 0.12394957983193278
+        "mean_prob": 0.8999019080162549,
+        "mean_uncert": 0.056139316835867224,
+        "high_uncert_rate": 0.13865546218487396
       },
       "BK": {
-        "detection_rate": 0.9600840336134454,
-        "escalation_rate": 0.031512605042016806,
+        "detection_rate": 0.9684873949579832,
+        "escalation_rate": 0.023109243697478993,
         "triage_coverage": 0.9915966386554622,
         "miss_rate": 0.008403361344537815,
-        "mean_prob": 0.7170922472102552,
-        "mean_uncert": 0.051944807592482004,
-        "high_uncert_rate": 0.12394957983193278
+        "mean_prob": 0.7179117748247725,
+        "mean_uncert": 0.056139316835867224,
+        "high_uncert_rate": 0.13865546218487396
       }
     },
     "Darkside": {
@@ -686,102 +686,102 @@
         "escalation_rate": 0.01348314606741573,
         "triage_coverage": 0.9955056179775281,
         "miss_rate": 0.0044943820224719105,
-        "mean_prob": 0.9460591054699394,
-        "mean_uncert": 0.023214369339690535,
-        "high_uncert_rate": 0.0696629213483146
+        "mean_prob": 0.9458906761381064,
+        "mean_uncert": 0.02379119167433989,
+        "high_uncert_rate": 0.06741573033707865
       },
       "BK": {
-        "detection_rate": 0.9887640449438202,
+        "detection_rate": 0.9865168539325843,
         "escalation_rate": 0.008988764044943821,
-        "triage_coverage": 0.9977528089887641,
-        "miss_rate": 0.0022471910112359553,
-        "mean_prob": 0.7437539217344831,
-        "mean_uncert": 0.023214369339690535,
-        "high_uncert_rate": 0.0696629213483146
+        "triage_coverage": 0.9955056179775281,
+        "miss_rate": 0.0044943820224719105,
+        "mean_prob": 0.7433266630166032,
+        "mean_uncert": 0.02379119167433989,
+        "high_uncert_rate": 0.06741573033707865
       }
     },
     "LockBit": {
       "n": 471,
       "B": {
-        "detection_rate": 0.9766454352441614,
-        "escalation_rate": 0.014861995753715499,
+        "detection_rate": 0.9745222929936306,
+        "escalation_rate": 0.016985138004246284,
         "triage_coverage": 0.9915074309978769,
         "miss_rate": 0.008492569002123142,
-        "mean_prob": 0.9257709732291045,
-        "mean_uncert": 0.035260126722339864,
-        "high_uncert_rate": 0.07855626326963906
+        "mean_prob": 0.9247867111314381,
+        "mean_uncert": 0.03455080561000743,
+        "high_uncert_rate": 0.07643312101910828
       },
       "BK": {
-        "detection_rate": 0.9787685774946921,
-        "escalation_rate": 0.012738853503184714,
+        "detection_rate": 0.9745222929936306,
+        "escalation_rate": 0.016985138004246284,
         "triage_coverage": 0.9915074309978769,
         "miss_rate": 0.008492569002123142,
-        "mean_prob": 0.7309181130077935,
-        "mean_uncert": 0.035260126722339864,
-        "high_uncert_rate": 0.07855626326963906
+        "mean_prob": 0.7305002858557772,
+        "mean_uncert": 0.03455080561000743,
+        "high_uncert_rate": 0.07643312101910828
       }
     },
     "REvil": {
       "n": 463,
       "B": {
-        "detection_rate": 0.9676025917926566,
+        "detection_rate": 0.9632829373650108,
         "escalation_rate": 0.03023758099352052,
-        "triage_coverage": 0.9978401727861771,
-        "miss_rate": 0.0021598272138228943,
-        "mean_prob": 0.8766204408384038,
-        "mean_uncert": 0.05374088523141058,
-        "high_uncert_rate": 0.16846652267818574
+        "triage_coverage": 0.9935205183585313,
+        "miss_rate": 0.0064794816414686825,
+        "mean_prob": 0.8783841335554617,
+        "mean_uncert": 0.05176507741399914,
+        "high_uncert_rate": 0.17278617710583152
       },
       "BK": {
-        "detection_rate": 0.978401727861771,
-        "escalation_rate": 0.019438444924406047,
-        "triage_coverage": 0.9978401727861771,
-        "miss_rate": 0.0021598272138228943,
-        "mean_prob": 0.7056619138426709,
-        "mean_uncert": 0.05374088523141058,
-        "high_uncert_rate": 0.16846652267818574
+        "detection_rate": 0.9719222462203023,
+        "escalation_rate": 0.02159827213822894,
+        "triage_coverage": 0.9935205183585313,
+        "miss_rate": 0.0064794816414686825,
+        "mean_prob": 0.7067421986751629,
+        "mean_uncert": 0.05176507741399914,
+        "high_uncert_rate": 0.17278617710583152
       }
     },
     "Ryuk": {
       "n": 484,
       "B": {
-        "detection_rate": 0.96900826446281,
-        "escalation_rate": 0.028925619834710745,
+        "detection_rate": 0.9710743801652892,
+        "escalation_rate": 0.026859504132231406,
         "triage_coverage": 0.9979338842975206,
         "miss_rate": 0.002066115702479339,
-        "mean_prob": 0.8889145028492635,
-        "mean_uncert": 0.049268842032102265,
-        "high_uncert_rate": 0.14669421487603307
+        "mean_prob": 0.8896724525069403,
+        "mean_uncert": 0.048326541707095806,
+        "high_uncert_rate": 0.14049586776859505
       },
       "BK": {
-        "detection_rate": 0.9793388429752066,
-        "escalation_rate": 0.02066115702479339,
+        "detection_rate": 0.9772727272727273,
+        "escalation_rate": 0.022727272727272728,
         "triage_coverage": 1.0,
         "miss_rate": 0.0,
-        "mean_prob": 0.7130275928099786,
-        "mean_uncert": 0.049268842032102265,
-        "high_uncert_rate": 0.14669421487603307
+        "mean_prob": 0.7125869551288687,
+        "mean_uncert": 0.048326541707095806,
+        "high_uncert_rate": 0.14049586776859505
       }
     },
     "WannaCry": {
       "n": 443,
       "B": {
-        "detection_rate": 0.9548532731376975,
-        "escalation_rate": 0.04288939051918736,
-        "triage_coverage": 0.9977426636568849,
-        "miss_rate": 0.002257336343115124,
-        "mean_prob": 0.8710752934486549,
-        "mean_uncert": 0.08550951173728748,
-        "high_uncert_rate": 0.3160270880361174
+        "detection_rate": 0.9571106094808126,
+        "escalation_rate": 0.03837471783295711,
+        "triage_coverage": 0.9954853273137697,
+        "miss_rate": 0.004514672686230248,
+        "mean_prob": 0.8706873129910325,
+        "mean_uncert": 0.08728273141746563,
+        "high_uncert_rate": 0.3363431151241535
       },
       "BK": {
-        "detection_rate": 0.9683972911963883,
+        "detection_rate": 0.9661399548532731,
         "escalation_rate": 0.029345372460496615,
-        "triage_coverage": 0.9977426636568849,
-        "miss_rate": 0.002257336343115124,
-        "mean_prob": 0.7007698775784157,
-        "mean_uncert": 0.08550951173728748,
-        "high_uncert_rate": 0.3160270880361174
+        "triage_coverage": 0.9954853273137697,
+        "miss_rate": 0.004514672686230248,
+        "mean_prob": 0.7040295310940753,
+        "mean_uncert": 0.08728273141746563,
+        "high_uncert_rate": 0.3363431151241535
       }
     }
   },
