@@ -173,14 +173,15 @@ def fig3_calibration():
 
 def fig5_policy():
     print("  Regenerating fig5_policy.pdf …")
-    e5 = RES["E5_policy_comparison"]
+    # Validation-tuned policies scored on test (eval_triage_val.py), as in Table policy_compare.
+    e5 = json.loads((ROOT / "results" / "triage_val.json").read_text())["summary"]
 
     def _get(d: dict, key: str) -> float:
         v = d[key]
         return v["mean"] if isinstance(v, dict) else float(v)
 
     policies = ["SABRE+\nFixed", "Grid\nSearch", "Bayesian\nTPE"]
-    keys     = ["sabre_plus_fixed", "grid_search", "bayesian_tpe"]
+    keys     = ["fixed", "grid", "tpe"]
 
     esc  = [_get(e5[k], "escalation_rate")    for k in keys]
     ac   = [_get(e5[k], "ac_rate")            for k in keys]
@@ -225,7 +226,7 @@ def fig5_policy():
 
 if __name__ == "__main__":
     print("Regenerating TIFS3 figures …")
-    fig2_roc()
-    fig3_calibration()
+    # fig2_roc and fig3_calibration are drawn by eval_calibration_roc.py from
+    # validation-fitted temperatures; the versions here use sabre2_eval's E2.
     fig5_policy()
     print("Done.")
