@@ -1,23 +1,19 @@
 {
-  "tau": 0.580348,
-  "kappa": 0.232267,
-  "tau_high": 0.909214,
-  "kappa_low": 0.231891,
-  "balanced_accuracy": 0.94475,
-  "escalation_rate": 0.55175,
+  "tau": 0.551527,
+  "kappa": 0.22457,
+  "tau_high": 0.587412,
+  "kappa_low": 0.224452,
+  "balanced_accuracy": 0.8707466458209231,
+  "escalation_rate": 0.1020595807282089,
+  "ac_rate": 0.42938580360426626,
+  "allow_rate": 0.4685546156675248,
+  "val_balanced_accuracy": 0.8631809948879801,
   "esc_penalty_used": 0.0,
-  "pipeline": 3,
   "n_trials": 300,
-  "n_samples": 4000,
-  "triage": {
-    "AUTO_CONTAIN": 1786,
-    "ESCALATE": 421,
-    "ALLOW": 1793
-  },
-  "confusion": {
-    "tn": 1786,
-    "fp": 214,
-    "fn": 7,
-    "tp": 1993
-  }
+  "sampler": "TPE seed 42",
+  "tuned_on": "random_stratified validation sessions, CTGAN Decision MLP seed 0 (T=1), sigma_max=max(sigma_b,sigma_k)",
+  "metrics_on": "random_stratified test sessions",
+  "n_val": 5421,
+  "n_test": 5438,
+  "source": "eval_triage_val.py; replaces the synthetic-triple tuning in policy_auto_legacy_synthetic.json"
 }

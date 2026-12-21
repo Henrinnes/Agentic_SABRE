@@ -1,92 +1,88 @@
 {
   "n_windows": 1397,
   "policy": {
-    "tau": 0.580348,
-    "kappa": 0.232267,
-    "tau_high": 0.909214,
-    "kappa_low": 0.231891,
-    "balanced_accuracy": 0.94475,
-    "escalation_rate": 0.55175,
+    "tau": 0.551527,
+    "kappa": 0.22457,
+    "tau_high": 0.587412,
+    "kappa_low": 0.224452,
+    "balanced_accuracy": 0.8707466458209231,
+    "escalation_rate": 0.1020595807282089,
+    "ac_rate": 0.42938580360426626,
+    "allow_rate": 0.4685546156675248,
+    "val_balanced_accuracy": 0.8631809948879801,
     "esc_penalty_used": 0.0,
-    "pipeline": 3,
     "n_trials": 300,
-    "n_samples": 4000,
-    "triage": {
-      "AUTO_CONTAIN": 1786,
-      "ESCALATE": 421,
-      "ALLOW": 1793
-    },
-    "confusion": {
-      "tn": 1786,
-      "fp": 214,
-      "fn": 7,
-      "tp": 1993
-    }
+    "sampler": "TPE seed 42",
+    "tuned_on": "random_stratified validation sessions, CTGAN Decision MLP seed 0 (T=1), sigma_max=max(sigma_b,sigma_k)",
+    "metrics_on": "random_stratified test sessions",
+    "n_val": 5421,
+    "n_test": 5438,
+    "source": "eval_triage_val.py; replaces the synthetic-triple tuning in policy_auto_legacy_synthetic.json"
   },
   "threshold_naive": 0.5,
   "overall": {
     "recall_behavioural": 0.4789,
-    "mean_prob": 0.4785,
-    "mean_uncert": 0.1496,
-    "esc_rate": 0.3286,
-    "auto_contain_rate": 0.1181
+    "mean_prob": 0.4779,
+    "mean_uncert": 0.1474,
+    "esc_rate": 0.267,
+    "auto_contain_rate": 0.2248
   },
   "per_variant": {
     "Conti_01": {
       "n": 199,
-      "recall": 0.4573,
-      "esc_rate": 0.3065,
-      "auto_contain_rate": 0.1307,
-      "mean_prob": 0.5035,
-      "mean_uncert": 0.1608
+      "recall": 0.4673,
+      "esc_rate": 0.2915,
+      "auto_contain_rate": 0.2161,
+      "mean_prob": 0.5097,
+      "mean_uncert": 0.1651
     },
     "Conti_02": {
       "n": 192,
-      "recall": 0.526,
-      "esc_rate": 0.3698,
-      "auto_contain_rate": 0.125,
-      "mean_prob": 0.5204,
-      "mean_uncert": 0.166
+      "recall": 0.5365,
+      "esc_rate": 0.3125,
+      "auto_contain_rate": 0.2448,
+      "mean_prob": 0.5118,
+      "mean_uncert": 0.1673
     },
     "Conti_03": {
       "n": 192,
-      "recall": 0.5,
-      "esc_rate": 0.3542,
-      "auto_contain_rate": 0.1094,
-      "mean_prob": 0.5137,
-      "mean_uncert": 0.1697
+      "recall": 0.5052,
+      "esc_rate": 0.2969,
+      "auto_contain_rate": 0.2292,
+      "mean_prob": 0.5186,
+      "mean_uncert": 0.1666
     },
     "Conti_04": {
       "n": 212,
-      "recall": 0.5802,
-      "esc_rate": 0.4009,
-      "auto_contain_rate": 0.1038,
+      "recall": 0.5755,
+      "esc_rate": 0.3066,
+      "auto_contain_rate": 0.2877,
       "mean_prob": 0.5458,
-      "mean_uncert": 0.1715
+      "mean_uncert": 0.1658
     },
     "Conti_05": {
       "n": 203,
-      "recall": 0.5468,
-      "esc_rate": 0.3793,
-      "auto_contain_rate": 0.1084,
-      "mean_prob": 0.5367,
-      "mean_uncert": 0.1646
+      "recall": 0.5517,
+      "esc_rate": 0.2562,
+      "auto_contain_rate": 0.266,
+      "mean_prob": 0.532,
+      "mean_uncert": 0.1523
     },
     "Conti_06": {
       "n": 204,
       "recall": 0.0931,
       "esc_rate": 0.0588,
-      "auto_contain_rate": 0.0441,
-      "mean_prob": 0.1265,
-      "mean_uncert": 0.0496
+      "auto_contain_rate": 0.0686,
+      "mean_prob": 0.127,
+      "mean_uncert": 0.0486
     },
     "Conti_07": {
       "n": 195,
-      "recall": 0.6564,
-      "esc_rate": 0.4359,
-      "auto_contain_rate": 0.2103,
-      "mean_prob": 0.6112,
-      "mean_uncert": 0.1676
+      "recall": 0.6308,
+      "esc_rate": 0.3538,
+      "auto_contain_rate": 0.2615,
+      "mean_prob": 0.6089,
+      "mean_uncert": 0.1688
     }
   }
 }

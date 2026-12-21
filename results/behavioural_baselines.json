@@ -4,72 +4,72 @@
       "auroc": 0.8784,
       "auprc": 0.8541,
       "ece": 0.0928,
-      "train_seconds": 0.2
+      "train_seconds": 0.6
     },
     "random_forest": {
       "auroc": 0.9949,
       "auprc": 0.9951,
       "ece": 0.0452,
-      "train_seconds": 1.4
+      "train_seconds": 0.9
     },
     "gradient_boosting": {
       "auroc": 0.9862,
       "auprc": 0.9864,
       "ece": 0.0409,
-      "train_seconds": 17.5
+      "train_seconds": 8.0
     },
     "mlp_ordinary": {
       "auroc": 0.9776,
       "auprc": 0.9781,
-      "ece": 0.0136,
-      "train_seconds": 3.1
+      "ece": 0.0133,
+      "train_seconds": 11.5
     },
     "svm_rbf": {
       "auroc": 0.9737,
       "auprc": 0.9676,
       "ece": 0.014,
-      "train_seconds": 43.3
+      "train_seconds": 23.4
     },
     "behavioural_cnn_mc_dropout": {
-      "auroc": 0.9807,
-      "auprc": 0.9814,
-      "ece": 0.0379
+      "auroc": 0.9803,
+      "auprc": 0.9812,
+      "ece": 0.0367
     }
   },
   "E_I": {
     "mc_dropout": {
-      "auroc": 0.9807,
-      "auprc": 0.9814,
-      "ece": 0.0379,
+      "auroc": 0.9803,
+      "auprc": 0.9812,
+      "ece": 0.0367,
       "error_rate_by_uncertainty_decile": [
         0.0,
+        0.0055,
         0.0,
-        0.0037,
-        0.0092,
-        0.0294,
-        0.0221,
-        0.068,
-        0.1544,
-        0.2099,
-        0.2228
+        0.0147,
+        0.0129,
+        0.0478,
+        0.0625,
+        0.1636,
+        0.2026,
+        0.2044
       ]
     },
     "deep_ensemble": {
       "n_members": 6,
-      "auroc": 0.9824,
-      "auprc": 0.9833,
-      "ece": 0.0307,
+      "auroc": 0.9825,
+      "auprc": 0.9834,
+      "ece": 0.0314,
       "error_rate_by_uncertainty_decile": [
         0.0,
         0.0018,
         0.0,
         0.0018,
-        0.011,
-        0.0165,
-        0.0533,
+        0.0129,
+        0.0184,
+        0.0404,
         0.1324,
-        0.1971,
-        0.3039
+        0.2081,
+        0.2965
       ]
     }
   }
